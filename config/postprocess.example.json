@@ -1,0 +1,63 @@
+{
+  "punctuation": {
+    "enabled": true,
+    "pause_markers": {
+      "<break>": "，",
+      "<pause>": "，",
+      "<silence>": "，",
+      "[pause]": "，"
+    },
+    "clause_markers": [
+      "然后呢", "所以说呢", "也就是说", "然后", "所以", "因此", "不过", "另外",
+      "接下来", "首先", "其次", "最后", "总之", "就是说"
+    ],
+    "question_words": [
+      "吗", "为什么", "怎么", "怎样", "如何", "多少", "哪些", "哪个", "什么",
+      "是不是", "有没有", "能不能", "可不可以", "行不行", "好不好", "对不对", "哪儿", "哪里"
+    ],
+    "question_tail_words": ["吗", "呢"],
+    "question_modal_words": ["能不能", "有没有", "是不是", "可不可以", "行不行", "好不好", "对不对", "会不会", "要不要"],
+    "question_blockers": ["没有", "没什么", "不用", "不要", "不会", "已经"],
+    "add_terminal_period": true,
+    "terminal_period": "。"
+  },
+
+  "filler": {
+    "enabled": true,
+    "pure_fillers": ["嗯", "啊", "呃", "哦", "诶"],
+    "dedupe_targets": ["就是说", "那个", "这个", "就是", "然后"],
+    "protected_terms": ["啊哈", "啊咪"],
+    "trim_leading_punctuation": true,
+    "remove_between_cjk": true
+  },
+
+  "number": {
+    "enabled": true,
+    "normalize_year": true,
+    "normalize_month": true,
+    "normalize_day": true,
+    "normalize_percent": true,
+    "format_amount": true,
+    "space_before_unit": true
+  },
+
+  "hotword": {
+    "enabled": true,
+    "terms": [
+      "示例科技",
+      "示例科技有限公司",
+      "会员空间平台",
+      "智汇云平台"
+    ],
+    "aliases": {
+      "会员空间平台": ["会员空间平抬"],
+      "智汇云平台": ["智汇云平抬"]
+    },
+    "min_similarity": 0.85,
+    "pinyin_backend": "auto",
+    "max_candidate_len": 12
+  },
+
+  "summary_label_changed": "已自动修改",
+  "summary_label_unchanged": "未修改"
+}

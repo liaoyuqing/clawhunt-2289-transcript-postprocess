@@ -1,0 +1,9 @@
+# 后处理模块核心包零第三方依赖；接口层可选。
+fastapi>=0.110
+uvicorn>=0.27
+pydantic>=2.6
+
+# 测试与证据生成
+pytest>=8.0
+pypinyin>=0.50
+matplotlib>=3.7

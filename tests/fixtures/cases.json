@@ -1,0 +1,377 @@
+{
+  "_comment": "本文件为虚构测试句集，全部为测试用虚构文本，不含任何真实个人信息或企业信息。",
+  "_note": "expected_text 由 config/postprocess.example.json 配置下的引擎实际产出，已人工逐条核对。",
+  "cases": [
+    {
+      "id": "T01",
+      "covers": "punctuation",
+      "raw_text": "今天我们开会讨论明年的计划",
+      "expected_text": "今天我们开会讨论明年的计划。",
+      "expected_rules": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T02",
+      "covers": "punctuation",
+      "raw_text": "你们能不能来现场",
+      "expected_text": "你们能不能来现场？",
+      "expected_rules": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T03",
+      "covers": "punctuation",
+      "raw_text": "这个方案怎么落地",
+      "expected_text": "这个方案怎么落地？",
+      "expected_rules": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T04",
+      "covers": "punctuation",
+      "raw_text": "他没有来过因为临时有会议",
+      "expected_text": "他没有来过因为临时有会议。",
+      "expected_rules": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T05",
+      "covers": "punctuation",
+      "raw_text": "首先看数据其次看结论",
+      "expected_text": "首先看数据，其次看结论。",
+      "expected_rules": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T06",
+      "covers": "punctuation",
+      "raw_text": "这个功能多少钱呢",
+      "expected_text": "这个功能多少钱呢？",
+      "expected_rules": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T07",
+      "covers": "punctuation",
+      "raw_text": "<break>这里是停顿标记",
+      "expected_text": "，这里是停顿标记。",
+      "expected_rules": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T08",
+      "covers": "filler",
+      "raw_text": "嗯这个方案我觉得可以",
+      "expected_text": "这个方案我觉得可以。",
+      "expected_rules": [
+        "filler",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T09",
+      "covers": "filler",
+      "raw_text": "啊我们先开始吧",
+      "expected_text": "我们先开始吧。",
+      "expected_rules": [
+        "filler",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T10",
+      "covers": "filler",
+      "raw_text": "呃这个我需要再想想",
+      "expected_text": "这个我需要再想想。",
+      "expected_rules": [
+        "filler",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T11",
+      "covers": "filler",
+      "raw_text": "那个那个我觉得挺好的",
+      "expected_text": "那个我觉得挺好的。",
+      "expected_rules": [
+        "filler",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T12",
+      "covers": "filler",
+      "raw_text": "就是说就是说我们达成一致了",
+      "expected_text": "就是说我们达成一致了。",
+      "expected_rules": [
+        "filler",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T13",
+      "covers": "filler",
+      "raw_text": "然后然后我们进入下一环节",
+      "expected_text": "然后我们进入下一环节。",
+      "expected_rules": [
+        "filler",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T14",
+      "covers": "filler",
+      "raw_text": "哦对了记得带材料",
+      "expected_text": "对了记得带材料。",
+      "expected_rules": [
+        "filler",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T15",
+      "covers": "filler",
+      "raw_text": "这个这个方案我来跟进",
+      "expected_text": "这个方案我来跟进。",
+      "expected_rules": [
+        "filler",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T16",
+      "covers": "filler",
+      "raw_text": "嗯啊呃三个填充词都出现",
+      "expected_text": "三个填充词都出现。",
+      "expected_rules": [
+        "filler",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T17",
+      "covers": "number",
+      "raw_text": "我们在二零二五年交付",
+      "expected_text": "我们在2025 年交付。",
+      "expected_rules": [
+        "number",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T18",
+      "covers": "number",
+      "raw_text": "目标是完成百分之三十的增长",
+      "expected_text": "目标是完成30%的增长。",
+      "expected_rules": [
+        "number",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T19",
+      "covers": "number",
+      "raw_text": "占比大约百分之十二点五",
+      "expected_text": "占比大约12.5%。",
+      "expected_rules": [
+        "number",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T20",
+      "covers": "number",
+      "raw_text": "预算是三万元",
+      "expected_text": "预算是3 万元。",
+      "expected_rules": [
+        "number",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T21",
+      "covers": "number",
+      "raw_text": "成本是两千五百元",
+      "expected_text": "成本是2,500 元。",
+      "expected_rules": [
+        "number",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T22",
+      "covers": "number",
+      "raw_text": "预算三百五十万元",
+      "expected_text": "预算350 万元。",
+      "expected_rules": [
+        "number",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T23",
+      "covers": "number",
+      "raw_text": "会议定在三月五日",
+      "expected_text": "会议定在3 月5 日。",
+      "expected_rules": [
+        "number",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T24",
+      "covers": "number",
+      "raw_text": "金额是 12345 元",
+      "expected_text": "金额是 12,345 元。",
+      "expected_rules": [
+        "number",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T25",
+      "covers": "number",
+      "raw_text": "营收八百万元整",
+      "expected_text": "营收800 万元整。",
+      "expected_rules": [
+        "number",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T26",
+      "covers": "number",
+      "raw_text": "这个功能多少钱呢",
+      "expected_text": "这个功能多少钱呢？",
+      "expected_rules": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T27",
+      "covers": "hotword",
+      "raw_text": "刚才示例科级的同事来了",
+      "expected_text": "刚才示例科技的同事来了。",
+      "expected_rules": [
+        "hotword",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T28",
+      "covers": "hotword",
+      "raw_text": "我们和示例科技有限公司签约了",
+      "expected_text": "我们和示例科技有限公司签约了。",
+      "expected_rules": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T29",
+      "covers": "hotword",
+      "raw_text": "会员空间平抬正在升级",
+      "expected_text": "会员空间平台正在升级。",
+      "expected_rules": [
+        "hotword",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T30",
+      "covers": "hotword",
+      "raw_text": "智汇云平抬上线了新版本",
+      "expected_text": "智汇云平台上线了新版本。",
+      "expected_rules": [
+        "hotword",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T31",
+      "covers": "hotword",
+      "raw_text": "他提到会员空间平台的新功能",
+      "expected_text": "他提到会员空间平台的新功能。",
+      "expected_rules": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T32",
+      "covers": "hotword",
+      "raw_text": "示例科级和示例科技都写错了",
+      "expected_text": "示例科技和示例科技都写错了。",
+      "expected_rules": [
+        "hotword",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T33",
+      "covers": "mixed",
+      "raw_text": "嗯那个那个我们在二零二五年要完成百分之三十的增长",
+      "expected_text": "那个我们在2025 年要完成30%的增长。",
+      "expected_rules": [
+        "filler",
+        "number",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T34",
+      "covers": "mixed",
+      "raw_text": "刚才示例科级的同事问这个功能多少钱呢",
+      "expected_text": "刚才示例科技的同事问这个功能多少钱呢？",
+      "expected_rules": [
+        "hotword",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T35",
+      "covers": "mixed",
+      "raw_text": "呃预算是三万元然后呢开始执行吧",
+      "expected_text": "预算是三万元，然后呢开始执行吧。",
+      "expected_rules": [
+        "filler",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T36",
+      "covers": "mixed",
+      "raw_text": "就是说就是说智汇云平台在二零二五年上线",
+      "expected_text": "就是说智汇云平台在2025 年上线。",
+      "expected_rules": [
+        "filler",
+        "number",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T37",
+      "covers": "mixed",
+      "raw_text": "啊哈这个产品不错",
+      "expected_text": "啊哈这个产品不错。",
+      "expected_rules": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "T38",
+      "covers": "number",
+      "raw_text": "这个项目分两期付款第一批三万元",
+      "expected_text": "这个项目分两期付款第一批3 万元。",
+      "expected_rules": [
+        "number",
+        "punctuation"
+      ]
+    }
+  ]
+}

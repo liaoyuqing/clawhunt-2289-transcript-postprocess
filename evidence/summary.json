@@ -1,0 +1,949 @@
+{
+  "case_count": 38,
+  "changed_segment_count": 38,
+  "raw_text_unchanged_count": 38,
+  "correction_count": 75,
+  "corrections_by_rule": {
+    "punctuation": 41,
+    "filler": 15,
+    "number": 14,
+    "hotword": 5
+  },
+  "rows": [
+    {
+      "id": "T01",
+      "raw_text": "今天我们开会讨论明年的计划",
+      "text": "今天我们开会讨论明年的计划。",
+      "rules": [
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T01",
+          "before": "今天我们开会讨论明年的计划",
+          "after": "今天我们开会讨论明年的计划。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "raw_text": "你们能不能来现场",
+      "text": "你们能不能来现场？",
+      "rules": [
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T02",
+          "before": "你们能不能来现场",
+          "after": "你们能不能来现场？",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "raw_text": "这个方案怎么落地",
+      "text": "这个方案怎么落地？",
+      "rules": [
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T03",
+          "before": "这个方案怎么落地",
+          "after": "这个方案怎么落地？",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "raw_text": "他没有来过因为临时有会议",
+      "text": "他没有来过因为临时有会议。",
+      "rules": [
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T04",
+          "before": "他没有来过因为临时有会议",
+          "after": "他没有来过因为临时有会议。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "raw_text": "首先看数据其次看结论",
+      "text": "首先看数据，其次看结论。",
+      "rules": [
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T05",
+          "before": "首先看数据其次看结论",
+          "after": "首先看数据，其次看结论",
+          "rule": "punctuation"
+        },
+        {
+          "segment_id": "T05",
+          "before": "首先看数据其次看结论",
+          "after": "首先看数据，其次看结论。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "raw_text": "这个功能多少钱呢",
+      "text": "这个功能多少钱呢？",
+      "rules": [
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T06",
+          "before": "这个功能多少钱呢",
+          "after": "这个功能多少钱呢？",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "raw_text": "<break>这里是停顿标记",
+      "text": "，这里是停顿标记。",
+      "rules": [
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T07",
+          "before": "<break>",
+          "after": "，",
+          "rule": "punctuation"
+        },
+        {
+          "segment_id": "T07",
+          "before": "，这里是停顿标记",
+          "after": "，这里是停顿标记。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "raw_text": "嗯这个方案我觉得可以",
+      "text": "这个方案我觉得可以。",
+      "rules": [
+        "filler",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T08",
+          "before": "嗯",
+          "after": "",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T08",
+          "before": "这个方案我觉得可以",
+          "after": "这个方案我觉得可以。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "raw_text": "啊我们先开始吧",
+      "text": "我们先开始吧。",
+      "rules": [
+        "filler",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T09",
+          "before": "啊",
+          "after": "",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T09",
+          "before": "我们先开始吧",
+          "after": "我们先开始吧。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "raw_text": "呃这个我需要再想想",
+      "text": "这个我需要再想想。",
+      "rules": [
+        "filler",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T10",
+          "before": "呃",
+          "after": "",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T10",
+          "before": "这个我需要再想想",
+          "after": "这个我需要再想想。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "raw_text": "那个那个我觉得挺好的",
+      "text": "那个我觉得挺好的。",
+      "rules": [
+        "filler",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T11",
+          "before": "那个那个",
+          "after": "那个",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T11",
+          "before": "那个我觉得挺好的",
+          "after": "那个我觉得挺好的。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "raw_text": "就是说就是说我们达成一致了",
+      "text": "就是说我们达成一致了。",
+      "rules": [
+        "filler",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T12",
+          "before": "就是说就是说",
+          "after": "就是说",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T12",
+          "before": "就是说我们达成一致了",
+          "after": "就是说我们达成一致了。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "raw_text": "然后然后我们进入下一环节",
+      "text": "然后我们进入下一环节。",
+      "rules": [
+        "filler",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T13",
+          "before": "然后然后",
+          "after": "然后",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T13",
+          "before": "然后我们进入下一环节",
+          "after": "然后我们进入下一环节。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T14",
+      "raw_text": "哦对了记得带材料",
+      "text": "对了记得带材料。",
+      "rules": [
+        "filler",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T14",
+          "before": "哦",
+          "after": "",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T14",
+          "before": "对了记得带材料",
+          "after": "对了记得带材料。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T15",
+      "raw_text": "这个这个方案我来跟进",
+      "text": "这个方案我来跟进。",
+      "rules": [
+        "filler",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T15",
+          "before": "这个这个",
+          "after": "这个",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T15",
+          "before": "这个方案我来跟进",
+          "after": "这个方案我来跟进。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T16",
+      "raw_text": "嗯啊呃三个填充词都出现",
+      "text": "三个填充词都出现。",
+      "rules": [
+        "filler",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T16",
+          "before": "呃",
+          "after": "",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T16",
+          "before": "嗯",
+          "after": "",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T16",
+          "before": "啊",
+          "after": "",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T16",
+          "before": "三个填充词都出现",
+          "after": "三个填充词都出现。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T17",
+      "raw_text": "我们在二零二五年交付",
+      "text": "我们在2025 年交付。",
+      "rules": [
+        "number",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T17",
+          "before": "二零二五年",
+          "after": "2025 年",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T17",
+          "before": "我们在2025 年交付",
+          "after": "我们在2025 年交付。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T18",
+      "raw_text": "目标是完成百分之三十的增长",
+      "text": "目标是完成30%的增长。",
+      "rules": [
+        "number",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T18",
+          "before": "百分之三十",
+          "after": "30%",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T18",
+          "before": "目标是完成30%的增长",
+          "after": "目标是完成30%的增长。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T19",
+      "raw_text": "占比大约百分之十二点五",
+      "text": "占比大约12.5%。",
+      "rules": [
+        "number",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T19",
+          "before": "百分之十二点五",
+          "after": "12.5%",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T19",
+          "before": "占比大约12.5%",
+          "after": "占比大约12.5%。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T20",
+      "raw_text": "预算是三万元",
+      "text": "预算是3 万元。",
+      "rules": [
+        "number",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T20",
+          "before": "三万元",
+          "after": "3 万元",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T20",
+          "before": "预算是3 万元",
+          "after": "预算是3 万元。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T21",
+      "raw_text": "成本是两千五百元",
+      "text": "成本是2,500 元。",
+      "rules": [
+        "number",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T21",
+          "before": "两千五百元",
+          "after": "2,500 元",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T21",
+          "before": "成本是2,500 元",
+          "after": "成本是2,500 元。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T22",
+      "raw_text": "预算三百五十万元",
+      "text": "预算350 万元。",
+      "rules": [
+        "number",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T22",
+          "before": "三百五十万元",
+          "after": "350 万元",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T22",
+          "before": "预算350 万元",
+          "after": "预算350 万元。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T23",
+      "raw_text": "会议定在三月五日",
+      "text": "会议定在3 月5 日。",
+      "rules": [
+        "number",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T23",
+          "before": "三月",
+          "after": "3 月",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T23",
+          "before": "五日",
+          "after": "5 日",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T23",
+          "before": "会议定在3 月5 日",
+          "after": "会议定在3 月5 日。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T24",
+      "raw_text": "金额是 12345 元",
+      "text": "金额是 12,345 元。",
+      "rules": [
+        "number",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T24",
+          "before": "12345 元",
+          "after": "12,345 元",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T24",
+          "before": "金额是 12,345 元",
+          "after": "金额是 12,345 元。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T25",
+      "raw_text": "营收八百万元整",
+      "text": "营收800 万元整。",
+      "rules": [
+        "number",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T25",
+          "before": "八百万元",
+          "after": "800 万元",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T25",
+          "before": "营收800 万元整",
+          "after": "营收800 万元整。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T26",
+      "raw_text": "这个功能多少钱呢",
+      "text": "这个功能多少钱呢？",
+      "rules": [
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T26",
+          "before": "这个功能多少钱呢",
+          "after": "这个功能多少钱呢？",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T27",
+      "raw_text": "刚才示例科级的同事来了",
+      "text": "刚才示例科技的同事来了。",
+      "rules": [
+        "hotword",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T27",
+          "before": "示例科级",
+          "after": "示例科技",
+          "rule": "hotword"
+        },
+        {
+          "segment_id": "T27",
+          "before": "刚才示例科技的同事来了",
+          "after": "刚才示例科技的同事来了。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T28",
+      "raw_text": "我们和示例科技有限公司签约了",
+      "text": "我们和示例科技有限公司签约了。",
+      "rules": [
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T28",
+          "before": "我们和示例科技有限公司签约了",
+          "after": "我们和示例科技有限公司签约了。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T29",
+      "raw_text": "会员空间平抬正在升级",
+      "text": "会员空间平台正在升级。",
+      "rules": [
+        "hotword",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T29",
+          "before": "会员空间平抬",
+          "after": "会员空间平台",
+          "rule": "hotword"
+        },
+        {
+          "segment_id": "T29",
+          "before": "会员空间平台正在升级",
+          "after": "会员空间平台正在升级。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T30",
+      "raw_text": "智汇云平抬上线了新版本",
+      "text": "智汇云平台上线了新版本。",
+      "rules": [
+        "hotword",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T30",
+          "before": "智汇云平抬",
+          "after": "智汇云平台",
+          "rule": "hotword"
+        },
+        {
+          "segment_id": "T30",
+          "before": "智汇云平台上线了新版本",
+          "after": "智汇云平台上线了新版本。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T31",
+      "raw_text": "他提到会员空间平台的新功能",
+      "text": "他提到会员空间平台的新功能。",
+      "rules": [
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T31",
+          "before": "他提到会员空间平台的新功能",
+          "after": "他提到会员空间平台的新功能。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T32",
+      "raw_text": "示例科级和示例科技都写错了",
+      "text": "示例科技和示例科技都写错了。",
+      "rules": [
+        "hotword",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T32",
+          "before": "示例科级",
+          "after": "示例科技",
+          "rule": "hotword"
+        },
+        {
+          "segment_id": "T32",
+          "before": "示例科技和示例科技都写错了",
+          "after": "示例科技和示例科技都写错了。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T33",
+      "raw_text": "嗯那个那个我们在二零二五年要完成百分之三十的增长",
+      "text": "那个我们在2025 年要完成30%的增长。",
+      "rules": [
+        "filler",
+        "number",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T33",
+          "before": "嗯",
+          "after": "",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T33",
+          "before": "那个那个",
+          "after": "那个",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T33",
+          "before": "二零二五年",
+          "after": "2025 年",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T33",
+          "before": "百分之三十",
+          "after": "30%",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T33",
+          "before": "那个我们在2025 年要完成30%的增长",
+          "after": "那个我们在2025 年要完成30%的增长。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T34",
+      "raw_text": "刚才示例科级的同事问这个功能多少钱呢",
+      "text": "刚才示例科技的同事问这个功能多少钱呢？",
+      "rules": [
+        "hotword",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T34",
+          "before": "示例科级",
+          "after": "示例科技",
+          "rule": "hotword"
+        },
+        {
+          "segment_id": "T34",
+          "before": "刚才示例科技的同事问这个功能多少钱呢",
+          "after": "刚才示例科技的同事问这个功能多少钱呢？",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T35",
+      "raw_text": "呃预算是三万元然后呢开始执行吧",
+      "text": "预算是三万元，然后呢开始执行吧。",
+      "rules": [
+        "filler",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T35",
+          "before": "呃",
+          "after": "",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T35",
+          "before": "预算是三万元然后呢开始执行吧",
+          "after": "预算是三万元，然后呢开始执行吧",
+          "rule": "punctuation"
+        },
+        {
+          "segment_id": "T35",
+          "before": "预算是三万元然后呢开始执行吧",
+          "after": "预算是三万元，然后呢开始执行吧。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T36",
+      "raw_text": "就是说就是说智汇云平台在二零二五年上线",
+      "text": "就是说智汇云平台在2025 年上线。",
+      "rules": [
+        "filler",
+        "number",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T36",
+          "before": "就是说就是说",
+          "after": "就是说",
+          "rule": "filler"
+        },
+        {
+          "segment_id": "T36",
+          "before": "二零二五年",
+          "after": "2025 年",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T36",
+          "before": "就是说智汇云平台在2025 年上线",
+          "after": "就是说智汇云平台在2025 年上线。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T37",
+      "raw_text": "啊哈这个产品不错",
+      "text": "啊哈这个产品不错。",
+      "rules": [
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T37",
+          "before": "啊哈这个产品不错",
+          "after": "啊哈这个产品不错。",
+          "rule": "punctuation"
+        }
+      ]
+    },
+    {
+      "id": "T38",
+      "raw_text": "这个项目分两期付款第一批三万元",
+      "text": "这个项目分两期付款第一批3 万元。",
+      "rules": [
+        "number",
+        "punctuation"
+      ],
+      "changed": true,
+      "label": "已自动修改",
+      "corrections": [
+        {
+          "segment_id": "T38",
+          "before": "三万元",
+          "after": "3 万元",
+          "rule": "number"
+        },
+        {
+          "segment_id": "T38",
+          "before": "这个项目分两期付款第一批3 万元",
+          "after": "这个项目分两期付款第一批3 万元。",
+          "rule": "punctuation"
+        }
+      ]
+    }
+  ]
+}
