@@ -1,0 +1,7 @@
+用例数: 38
+改动段数: 38
+raw_text 保持不变: 38/38
+改动总条数: 75
+按规则统计: {"punctuation": 41, "filler": 15, "number": 14, "hotword": 5}
+报告: summary.json
+图示: samples.png
